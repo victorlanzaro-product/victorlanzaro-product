@@ -1,19 +1,19 @@
 <div align="center">
 
-![Victor Lanzaro, Product Engineer e AI Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,45:C2410C,100:F59E0B&height=210&section=header&text=Victor%20Lanzaro&fontSize=48&fontColor=FFF7ED&fontAlignY=36&desc=Product%20Engineer%20%E2%80%A2%20AI%20Engineer&descAlignY=57&descSize=20&animation=fadeIn)
+![Victor Lanzaro, Product Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,45:C2410C,100:F59E0B&height=210&section=header&text=Victor%20Lanzaro&fontSize=48&fontColor=FFF7ED&fontAlignY=36&desc=Product%20Engineer&descAlignY=57&descSize=20&animation=fadeIn)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=FDBA74&center=true&vCenter=true&width=760&lines=Do+problema+ao+produto%2C+no+ar.;Agentes%2C+RAG+e+avalia%C3%A7%C3%A3o+com+humano+no+circuito.;Produtos+de+IA+que+um+time+realmente+usa.)](https://victorlanzaro.pages.dev/)
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-victorlanzaro.pages.dev-C2410C?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://victorlanzaro.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Lanzaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorhugolanzaro/)
 
-<sub>Product Engineer · AI Engineer · Brasília, Brasil (UTC−3) · remoto</sub>
+<sub>Product Engineer · Brasília, Brasil (UTC−3) · remoto</sub>
 
 </div>
 
 ## Sobre
 
-Sou **Product Engineer e AI Engineer**. Construo produtos com IA do problema até a produção.
+Sou **Product Engineer**. Construo produtos com IA do problema até a produção.
 
 Começo onde o trabalho quebra: processos, pessoas e passagens de bastão. Mapeio o fluxo, construo o produto com IA, coloco revisão e aprovação humana onde elas importam e entrego algo que um time usa no dia a dia.
 
@@ -29,7 +29,7 @@ Começo onde o trabalho quebra: processos, pessoas e passagens de bastão. Mapei
 
 | Área | Como atuo |
 | --- | --- |
-| **AI Engineering** | Agentes, workflows agênticos, RAG e MCP, com avaliação, citações e abstenção quando falta evidência. |
+| **Agentes e IA** | Agentes, workflows agênticos, RAG e MCP, com avaliação, citações e abstenção quando falta evidência. |
 | **Product Engineering** | Da descoberta ao deploy: PRD, critérios de aceite, código, testes e infraestrutura. |
 | **Human-in-the-loop** | Revisão e aprovação humana nos pontos de risco, com decisões rastreáveis. |
 | **Processos** | Mapeio AS-IS e TO-BE (BPMN, SIPOC) antes de escolher a tecnologia. |
@@ -39,8 +39,6 @@ Começo onde o trabalho quebra: processos, pessoas e passagens de bastão. Mapei
 ### [Mirante Sabiá](https://github.com/victorlanzaro-product/mirante-sabia)
 
 **App desktop local para coordenar um squad de agentes de IA, com você no controle.** O Maestro planeja, o Dev implementa, o Reviewer revisa e **o humano decide o que entra**.
-
-<a href="https://github.com/victorlanzaro-product/mirante-sabia"><img src="https://raw.githubusercontent.com/victorlanzaro-product/mirante-sabia/main/outputs/a1a-eixo-demo12.png" alt="Escritório pixel-art do Mirante Sabiá com a demo fictícia de 12 agentes" width="100%" /></a>
 
 - **Event Log como fonte de verdade:** cada evento fica persistido em SQLite e pode ser reproduzido. A ADE e o escritório em pixel-art só exibem esse log.
 - **Gate humano:** os pedidos de aprovação ficam numa fila, e o app nunca aprova nem executa uma ação no lugar do operador.
@@ -97,7 +95,7 @@ Estou aberto a conversas sobre product engineering e produtos de IA, em formato 
 
 <br /><br />
 
-<i>Este perfil foi feito com IA. A experiência, não.</i>
+<i>Do problema ao produto, no ar.</i>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,45:C2410C,100:F59E0B&height=110&section=footer)
 

@@ -1,128 +1,103 @@
 <div align="center">
 
-![Victor Lanzaro, Product Operations](https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,45:C2410C,100:F59E0B&height=210&section=header&text=Victor%20Lanzaro&fontSize=48&fontColor=FFF7ED&fontAlignY=36&desc=Product%20Operations%20%E2%80%A2%20AI%20Operations%20%E2%80%A2%20Applied%20AI&descAlignY=57&descSize=18&animation=fadeIn)
+![Victor Lanzaro, Product Engineer e AI Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,45:C2410C,100:F59E0B&height=210&section=header&text=Victor%20Lanzaro&fontSize=48&fontColor=FFF7ED&fontAlignY=36&desc=Product%20Engineer%20%E2%80%A2%20AI%20Engineer&descAlignY=57&descSize=20&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=FDBA74&center=true&vCenter=true&width=760&lines=Transformando+problemas+complexos+em+produtos+claros+e+inteligentes.;Produto%2C+processos+e+IA+com+crit%C3%A9rio%2C+evid%C3%AAncia+e+governan%C3%A7a.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=FDBA74&center=true&vCenter=true&width=760&lines=Do+problema+ao+produto%2C+no+ar.;Agentes%2C+RAG+e+avalia%C3%A7%C3%A3o+com+humano+no+circuito.;Produtos+de+IA+que+um+time+realmente+usa.)](https://victorlanzaro.pages.dev/)
 
-[![Product Management](https://img.shields.io/badge/Product%20Management-C2410C?style=for-the-badge)](#como-gero-valor)
-[![AI Operations](https://img.shields.io/badge/AI%20Operations-EA580C?style=for-the-badge)](#projetos-selecionados)
-[![Applied AI](https://img.shields.io/badge/Applied%20AI-F59E0B?style=for-the-badge&logoColor=111827)](#competências-e-ferramentas)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-victorlanzaro.pages.dev-C2410C?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://victorlanzaro.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Lanzaro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorhugolanzaro/)
 
-<sub>Product Operations | AI Operations & Applied AI</sub>
+<sub>Product Engineer · AI Engineer · Brasília, Brasil (UTC−3) · remoto</sub>
 
 </div>
 
 ## Sobre
 
-Sou **Product Operations com foco em AI Operations e IA aplicada**.
+Sou **Product Engineer e AI Engineer**. Construo produtos com IA do problema até a produção.
 
-Trabalho na interseção entre produto, processos e engenharia para transformar problemas operacionais pouco estruturados em produtos e sistemas claros, mensuráveis e capazes de evoluir.
-
-Meu trabalho começa antes da tecnologia. Busco entender o contexto, identificar o problema certo, explicitar critérios de decisão e definir como o sucesso será medido. A partir disso, desenho e implemento soluções com evidência, governança e utilidade real.
+Começo onde o trabalho quebra: processos, pessoas e passagens de bastão. Mapeio o fluxo, construo o produto com IA, coloco revisão e aprovação humana onde elas importam e entrego algo que um time usa no dia a dia.
 
 <div align="center">
 
-`Descobrir` &nbsp;→&nbsp; `Priorizar` &nbsp;→&nbsp; `Construir` &nbsp;→&nbsp; `Medir` &nbsp;→&nbsp; `Evoluir`
+`Problema` &nbsp;→&nbsp; `Mapa` &nbsp;→&nbsp; `Build` &nbsp;→&nbsp; `Review` &nbsp;→&nbsp; `Live`
+
+**[→ Veja o portfólio completo, com a demo do time de agentes](https://victorlanzaro.pages.dev/)**
 
 </div>
 
-## Como gero valor
+## O que eu faço
 
 | Área | Como atuo |
 | --- | --- |
-| **Product Discovery** | Transformo entrevistas, dados e sinais dispersos em problemas priorizados e oportunidades de produto. |
-| **Estratégia e decisão** | Estruturo critérios, trade-offs, métricas e recomendações explicáveis. |
-| **AI Operations** | Identifico onde IA e automação podem gerar valor real, considerando viabilidade, risco e governança. |
-| **Product Delivery** | Conecto produto e engenharia para transformar hipóteses em soluções testáveis e evolutivas. |
-| **Processos e qualidade** | Modelo fluxos claros, verificáveis e preparados para melhoria contínua. |
+| **AI Engineering** | Agentes, workflows agênticos, RAG e MCP, com avaliação, citações e abstenção quando falta evidência. |
+| **Product Engineering** | Da descoberta ao deploy: PRD, critérios de aceite, código, testes e infraestrutura. |
+| **Human-in-the-loop** | Revisão e aprovação humana nos pontos de risco, com decisões rastreáveis. |
+| **Processos** | Mapeio AS-IS e TO-BE (BPMN, SIPOC) antes de escolher a tecnologia. |
 
-## Projetos selecionados
+## Projeto principal
 
-### [Operational AI Diagnostic](https://github.com/victorlanzaro-product/operational-ai-diagnostic)
+### [Mirante Sabiá](https://github.com/victorlanzaro-product/mirante-sabia)
 
-**Problema:** entrevistas e reuniões produzem conhecimento disperso, difícil de transformar em decisões.
+**App desktop local para coordenar um squad de agentes de IA, com você no controle.** O Maestro planeja, o Dev implementa, o Reviewer revisa e **o humano decide o que entra**.
 
-**Solução:** estrutura atividades, capacidade, gargalos, riscos e oportunidades de IA e automação. Separa fatos, inferências e recomendações, com critérios de viabilidade, risco e governança.
+<a href="https://github.com/victorlanzaro-product/mirante-sabia"><img src="https://raw.githubusercontent.com/victorlanzaro-product/mirante-sabia/main/outputs/a1a-eixo-demo12.png" alt="Escritório pixel-art do Mirante Sabiá com a demo fictícia de 12 agentes" width="100%" /></a>
 
-**Foco:** descoberta de produto, diagnóstico operacional, priorização e governança de automação.
+- **Event Log como fonte de verdade:** cada evento fica persistido em SQLite e pode ser reproduzido. A ADE e o escritório em pixel-art só exibem esse log.
+- **Gate humano:** os pedidos de aprovação ficam numa fila, e o app nunca aprova nem executa uma ação no lugar do operador.
+- **Multi-provider:** Codex CLI e Claude Code, com escolha de provider e modelo por agente, sem troca silenciosa quando algo falha.
+- **Governança:** segredos ficam fora do log, as evidências passam por redação e a auditoria é exportável.
 
-`AI Operations` · `Product Discovery` · `Decision Systems`
+`Electron` · `TypeScript` · `React` · `SQLite` · `Codex CLI` · `Claude Code` · `Vitest`
 
-### [GitHub Searcher Agent](https://github.com/victorlanzaro-product/github-searcher-agent)
+## Outros projetos
 
-**Problema:** encontrar repositórios relevantes exige pesquisa manual e critérios que normalmente ficam implícitos.
-
-**Solução:** busca e filtra candidatos, reduz resultados de baixo sinal e gera listas priorizadas em Markdown ou JSON. O score torna visíveis os critérios de relevância, atividade, qualidade e aderência ao contexto.
-
-**Foco:** descoberta assistida, critérios de priorização e recomendações explicáveis.
-
-`Python` · `GitHub API` · `OpenAI Responses API` · `Claude API`
-
-### [BPMN Camunda](https://github.com/victorlanzaro-product/bpmn-camunda)
-
-**Problema:** diagramas de processo visualmente convincentes nem sempre são válidos ou reutilizáveis.
-
-**Solução:** gera BPMN 2.0 a partir de texto ou imagem, usando um modelo intermediário, validação contra o schema da OMG e prévia em SVG antes da entrega.
-
-**Foco:** modelagem de processos, qualidade da entrega e validação técnica.
-
-`Python` · `BPMN 2.0` · `Camunda` · `Validação XSD`
-
-### [Motion Lab](https://github.com/victorlanzaro-product/motion-lab)
-
-**Problema:** aplicações de visão computacional podem comprometer privacidade e dificultar a explicação das decisões do modelo.
-
-**Solução:** pipeline local de webcam para pose, features, gestos e aprendizado de máquina em tempo real. Trabalha apenas com landmarks temporários, não armazena vídeo e compara sinais produzidos por regras e modelo.
-
-**Foco:** produto experimental, privacidade por design e IA explicável.
-
-`OpenCV` · `MediaPipe` · `FastAPI` · `WebSocket` · `scikit-learn`
-
-<details>
-<summary><b>Mais em construção</b></summary>
-
-O **[Detector de Risco de Decisão](https://github.com/victorlanzaro-product/detector-risco-decisao)** é um projeto de aprendizado em ML para classificar riscos em textos curtos. A proposta prioriza desenvolvimento orientado por especificação, revisão independente, reprodutibilidade e limites documentados, sem tratar um experimento didático como produto pronto.
-
-</details>
+| Projeto | O que faz | Stack |
+| --- | --- | --- |
+| **[Edital Claro](https://github.com/victorlanzaro-product/edital-claro)** | CLI que responde perguntas sobre editais com trechos exatos e citações, e se abstém quando falta evidência. | `Python` `RAG` `BM25` `Evals` |
+| **[Operational AI Diagnostic](https://github.com/victorlanzaro-product/operational-ai-diagnostic)** | Transforma transcrições de entrevistas em diagnóstico operacional, separando fato, inferência e recomendação. | `Claude Code` `Skills` `AI Ops` |
+| **[BPMN Camunda](https://github.com/victorlanzaro-product/bpmn-camunda)** | Skill do Claude Code que gera BPMN 2.0 a partir de foto ou entrevista e valida contra o schema da OMG. | `Python` `BPMN 2.0` `XSD` |
+| **[GitHub Searcher Agent](https://github.com/victorlanzaro-product/github-searcher-agent)** | Busca repositórios, filtra baixo sinal, ranqueia com score de cinco sinais e gera shortlist com LLM. | `Python` `GitHub API` `Claude API` |
+| **[Motion Lab](https://github.com/victorlanzaro-product/motion-lab)** | Reconhecimento de gestos local (webcam, pose, features, gestos) sem armazenar vídeo. | `OpenCV` `MediaPipe` `FastAPI` |
 
 ## Como eu trabalho
 
 ```yaml
 princípios:
   problema_antes_da_tecnologia: "começar por contexto, decisão e critério de aceite"
-  evidência_antes_da_promessa: "não esconder limites, dados ou incertezas"
-  automação_com_responsabilidade: "incluir governança, riscos e validações"
-  decisões_rastreáveis: "documentar o que será difícil de reverter"
+  evidência_antes_da_promessa: "medir, citar a fonte e se abster quando não houver evidência"
+  humano_no_circuito: "aprovação humana onde o erro custa caro"
+  entregar_em_produção: "um produto só conta quando alguém usa"
 ```
 
-## Competências e ferramentas
+## Stack
 
-| Competência | Tecnologias e práticas |
+| Área | Ferramentas |
 | --- | --- |
-| **Produto** | Discovery, priorização, métricas, critérios de aceite e documentação de decisões |
-| **IA aplicada** | OpenAI, Claude, scikit-learn, agentes e avaliação de resultados |
-| **Automação e engenharia** | Python, FastAPI, APIs, GitHub Actions e Docker |
-| **Visão computacional** | OpenCV, MediaPipe e processamento em tempo real |
-| **Processos** | BPMN 2.0, Camunda, validação XSD e modelagem operacional |
+| **IA e agentes** | Claude Code, Codex CLI, MCP, agentes, workflows agênticos, prompt design |
+| **Retrieval e avaliação** | RAG, BM25, embeddings locais, Recall@3, MRR@3, testes de citação e abstenção |
+| **Aplicações** | Python, FastAPI, React, TypeScript, Electron, Streamlit |
+| **Cloud e qualidade** | GCP, Terraform, GitHub Actions, pytest, Vitest, Ruff, BDD |
+| **Dados** | SQL, Power BI, Tableau, visualização de dados |
+| **Produto e processos** | PRDs, Definition of Ready/Done, Dual-Track Agile, BPMN 2.0, SIPOC |
 
 <div align="center">
 
-![Tecnologias](https://skillicons.dev/icons?i=python,fastapi,git,github,docker,githubactions&theme=dark)
+![Tecnologias](https://skillicons.dev/icons?i=python,fastapi,react,ts,electron,gcp,terraform,docker,githubactions&theme=dark)
 
 </div>
 
 ## Vamos conversar
 
-Tenho interesse em produtos que envolvam operações complexas, automação responsável e IA aplicada. Se você está trabalhando em um problema nessa interseção, será um prazer trocar ideias.
+Estou aberto a conversas sobre product engineering e produtos de IA, em formato remoto.
 
 <div align="center">
 
-[![Conecte-se comigo no LinkedIn](https://img.shields.io/badge/Conecte--se%20comigo%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorhugolanzaro/)
+[![Portfólio](https://img.shields.io/badge/Visite%20o%20portf%C3%B3lio-C2410C?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://victorlanzaro.pages.dev/)
+[![LinkedIn](https://img.shields.io/badge/Conecte--se%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victorhugolanzaro/)
 
 <br /><br />
 
-<i>Clareza operacional é uma forma de respeitar quem usa, mantém e evolui o sistema.</i>
+<i>Este perfil foi feito com IA. A experiência, não.</i>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,45:C2410C,100:F59E0B&height=110&section=footer)
 

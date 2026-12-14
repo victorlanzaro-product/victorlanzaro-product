@@ -13,11 +13,17 @@
 
 ## Sobre
 
-Sou **Product Engineer**. Construo produtos com IA do problema até a produção.
+Sou **Product Engineer**. Construo produtos com IA do problema até a produção, e meço se eles mudaram alguma coisa.
 
-Começo onde o trabalho quebra: processos, pessoas e passagens de bastão. Mapeio o fluxo, construo o produto com IA, coloco revisão e aprovação humana onde elas importam e entrego algo que um time usa no dia a dia.
+Começo onde o trabalho quebra: processos, pessoas e passagens de bastão. Mapeio o fluxo, construo o produto, coloco revisão e aprovação humana onde o erro custa caro e entrego algo que um time usa no dia a dia.
+
+Hoje sou **AI Ops Engineer na Loft**. Antes passei por Central IT, Toric e Cidadania4u, sempre entre produto, operações e engenharia.
 
 <div align="center">
+
+| **10+** | **−25%** | **−23%** | **98%** | **−40%** |
+| :---: | :---: | :---: | :---: | :---: |
+| produtos sob o padrão de qualidade de entrega que criei | no tempo de ativação de 5.000+ clientes | de churn com discovery guiado por NPS e CSAT | de CSAT mantido enquanto o churn caía | de retrabalho no suporte |
 
 `Problema` &nbsp;→&nbsp; `Mapa` &nbsp;→&nbsp; `Build` &nbsp;→&nbsp; `Review` &nbsp;→&nbsp; `Live`
 
@@ -27,12 +33,14 @@ Começo onde o trabalho quebra: processos, pessoas e passagens de bastão. Mapei
 
 ## O que eu faço
 
-| Área | Como atuo |
-| --- | --- |
-| **Agentes e IA** | Agentes, workflows agênticos, RAG e MCP, com avaliação, citações e abstenção quando falta evidência. |
-| **Product Engineering** | Da descoberta ao deploy: PRD, critérios de aceite, código, testes e infraestrutura. |
-| **Human-in-the-loop** | Revisão e aprovação humana nos pontos de risco, com decisões rastreáveis. |
-| **Processos** | Mapeio AS-IS e TO-BE (BPMN, SIPOC) antes de escolher a tecnologia. |
+| Frente | O que entrego | Onde já fiz |
+| --- | --- | --- |
+| **Produtos internos com IA** | Ferramentas que colegas usam de verdade, do mapeamento ao deploy. | Na Loft, uma ferramenta para colegas publicarem no Google Cloud os apps que criam com IA. |
+| **Agentes com humano no circuito** | Workflows agênticos com checkpoints de revisão e aprovação, documentados e monitorados. | Loft, com negócio, produto, dados e engenharia; Mirante Sabiá, meu projeto aberto. |
+| **Mapeamento de processos para produto** | Visão de ponta a ponta do AS-IS e do TO-BE, que vira PRD e backlog. | Na Loft, uma plataforma que mapeia um departamento inteiro e gera o PRD. |
+| **Qualidade de entrega** | Definition of Ready e Done, BDD, critérios de aceite, quality gates e SLAs. | Na Central IT, o Delivery Quality Model, padrão de governança em 10+ produtos. |
+| **RAG e avaliação** | Respostas com citação, abstenção sem evidência e métricas como Recall@3 e MRR@3. | Edital Claro. |
+| **Operações e dados** | Redesenho de fluxos, KPIs, SLAs e dashboards executivos. | Na Cidadania4u, −35% no tempo de execução e −40% no tempo de resposta no Zendesk. Na Toric, BPMN, SIPOC e dashboards em Power BI. |
 
 ## Projeto principal
 
